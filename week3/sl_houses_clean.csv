@@ -1,0 +1,40 @@
+listing_id,location,raw_beds,raw_sqft,raw_perches,dist_fort_km,raw_price,scrape_note,bedrooms,sqft,perches,price_m_lkr
+LPW-5972766,Nugegoda (Jambugasmulla),4 Beds,"2,169 sqft",13.74 Perches,9.5,Rs. 50M,Valid,4.0,2169.0,13.74,50.0
+LPW-5955606,Nugegoda (Modern 6BR),6 Beds,"5,500 sqft",14.80 Perches,9.2,Rs. 143M ONO,Valid,6.0,5500.0,14.8,143.0
+LPW-53752,Nugegoda (Kandawatta Rd),4 Beds,"4,500 sqft",19.00 Perches,9.0,Rs. 88M Negotiable,Valid,4.0,4500.0,19.0,88.0
+LPW-54985,Nugegoda (Jambugasmulla Rd),5 Beds,"5,165 sqft",13.70 Perches,9.3,Rs. 155M Negotiable,Valid,5.0,5165.0,13.7,155.0
+LPW-47545,Nugegoda (Stanley Thilakarathna),4 Beds,"2,000 sqft",11.00 Perches,9.8,Rs. 59M Negotiable,Valid,4.0,2000.0,11.0,59.0
+LPW-NUG-01,Nugegoda (Mirihana),3 Beds,"2,150 sqft",10.00 Perches,10.2,Rs. 44M Negotiable,Valid,3.0,2150.0,10.0,44.0
+LPW-NUG-02,Nugegoda (Udahamulla),4 Beds,"1,300 sqft",8.00 Perches,10.5,Rs. 40M,Valid,4.0,1300.0,8.0,40.0
+LPW-NUG-03,Nugegoda (Hot Deal),4 Beds,"2,250 sqft",10.50 Perches,9.6,Rs. 57.5M ONO,Valid,4.0,2250.0,10.5,57.5
+LPW-NUG-04,Nugegoda (Residential),4 Beds,"3,300 sqft",12.00 Perches,9.4,Rs. 85M,Valid,4.0,3300.0,12.0,85.0
+LPW-NUG-05,Nugegoda (Luxury Lift),4 Beds,"4,160 sqft",14.00 Perches,9.1,Rs. 150M Negotiable,Valid,4.0,4160.0,14.0,150.0
+LPW-DEH-01,Dehiwala (Fernando Gardens),4 Beds,"3,500 sqft",10.14 Perches,8.5,Rs. 150M,Valid,4.0,3500.0,10.14,150.0
+LPW-DEH-02,Dehiwala (Carron Place),4 Beds,"3,200 sqft",7.80 Perches,8.2,Rs. 180M,Valid,4.0,3200.0,7.8,180.0
+LPW-DEH-03,Dehiwala (Anderson Rd),4 Beds,"2,000 sqft",15.00 Perches,8.0,Rs. 180M,Valid,4.0,2000.0,15.0,180.0
+LPW-KOT-01,Pita Kotte (Two Storey),4 Beds,"2,300 sqft",10.00 Perches,8.8,Rs. 68M,Valid,4.0,2300.0,10.0,68.0
+LPW-C15-01,Colombo 15 (St Mary's Rd),2 Beds,"1,450 sqft",8.00 Perches,7.5,Rs. 51.2M Negotiable,Valid,2.0,1450.0,8.0,51.2
+LPW-C15-02,Colombo 15 (Aluthmawatha),3 Beds,"1,754 sqft",15.00 Perches,4.2,Rs. 82.5M,Valid,3.0,1754.0,15.0,82.5
+LPW-C06-01,Colombo 6 (46th Lane Wellawatte),5 Beds,"2,662 sqft",10.00 Perches,6.8,Rs. 115M Negotiable,Valid,5.0,2662.0,10.0,115.0
+LPW-C06-02,Colombo 6 (Off Havelock Rd),4 Beds,"2,700 sqft",11.00 Perches,6.2,Rs. 123M,Valid,4.0,2700.0,11.0,123.0
+LPW-C06-03,Colombo 6 (Pamankada Lane),5 Beds,"4,400 sqft",14.50 Perches,6.5,Rs. 180M Negotiable,Valid,5.0,4400.0,14.5,180.0
+LPW-C06-04,Colombo 6 (Swarna Rd 4-Unit),8 Beds,"9,000 sqft",20.00 Perches,6.0,Rs. 350M,Valid,8.0,9000.0,20.0,350.0
+LPW-C08-01,Colombo 8 (Borella Old House),4 Beds,"2,500 sqft",10.00 Perches,4.0,Rs. 100M Negotiable,Valid,4.0,2500.0,10.0,100.0
+LPW-C08-02,Colombo 8 (Fairfield Gardens),4 Beds,"2,500 sqft",12.00 Perches,3.8,Rs. 130M Negotiable,Valid,4.0,2500.0,12.0,130.0
+LPW-C08-03,Colombo 8 (Rodney Place),6 Beds,"5,000 sqft",23.00 Perches,4.1,Rs. 200M Negotiable,Valid,6.0,5000.0,23.0,200.0
+LPW-C08-04,Colombo 8 (D.S. Senanayake Mw),3 Beds,"3,000 sqft",19.65 Perches,3.9,Rs. 255M Negotiable,Valid,3.0,3000.0,19.65,255.0
+LPW-C08-05,Colombo 8 (Cotta Rd Borella),6 Beds,"3,535 sqft",18.00 Perches,4.2,Rs. 325M,Valid,6.0,3535.0,18.0,325.0
+LPW-C05-01,Colombo 5 (Residential),3 Beds,"2,500 sqft",10.50 Perches,5.2,Rs. 140M Negotiable,Valid,3.0,2500.0,10.5,140.0
+LPW-C05-02,Colombo 5 (Police Park Ave),3 Beds,"1,500 sqft",9.00 Perches,5.0,Rs. 150M,Valid,3.0,1500.0,9.0,150.0
+LPW-C05-03,Colombo 5 (Edmonton Rd),6 Beds,"1,775 sqft",15.42 Perches,5.5,Rs. 208M Negotiable,Valid,6.0,1775.0,15.42,208.0
+LPW-C05-04,Colombo 5 (Prime 9BR),7 Beds,"4,000 sqft",16.00 Perches,5.1,Rs. 300M Negotiable,Valid,7.0,4000.0,16.0,300.0
+LPW-C03-01,Colombo 3 (Alfred House Gdns),5 Beds,"8,500 sqft",22.00 Perches,3.2,Rs. 285M,Valid,5.0,8500.0,22.0,285.0
+LPW-C07-01,Colombo 7 (Col 7 Residential),4 Beds,"3,500 sqft",12.00 Perches,3.5,Rs. 230M Negotiable,Valid,4.0,3500.0,12.0,230.0
+LPW-C07-02,Colombo 7 (PDH85),4 Beds,"4,200 sqft",9.70 Perches,3.4,Rs. 230M ONO,Valid,4.0,4200.0,9.7,230.0
+LPW-C07-03,Colombo 7 (Rosmead Place),4 Beds,"3,580 sqft",15.00 Perches,3.3,Rs. 371.5M Negotiable,Valid,4.0,3580.0,15.0,371.5
+LPW-C07-04,Colombo 7 (Bullers Lane),5 Beds,"5,441 sqft",17.84 Perches,3.6,Rs. 400M,Valid,5.0,5441.0,17.84,400.0
+LPW-C07-05,Colombo 7 (Ward/Rosmead),5 Beds,"5,200 sqft",18.00 Perches,3.3,Rs. 450M Negotiable,Valid,5.0,5200.0,18.0,450.0
+LPW-C07-06,Colombo 7 (Luxury 6000sqft),5 Beds,"6,000 sqft",20.00 Perches,3.2,Rs. 550M,Valid,5.0,6000.0,20.0,550.0
+LPW-C07-07,Colombo 7 (Alexandra Place 1),5 Beds,"6,500 sqft",17.30 Perches,3.4,Rs. 650M Negotiable,Valid,5.0,6500.0,17.3,650.0
+LPW-C07-08,Colombo 7 (Alexandra Place 2),5 Beds,"8,000 sqft",24.00 Perches,3.4,Rs. 700M ONO,Valid,5.0,8000.0,24.0,700.0
+LPW-C05-MISS,Colombo 5 (Jawatta - Missing Sqft),5 Beds,,11.50 Perches,5.0,Rs. 160M Negotiable,Missing_Sqft,5.0,3500.0,11.5,160.0

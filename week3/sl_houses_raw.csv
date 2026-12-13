@@ -1,0 +1,42 @@
+listing_id,location,raw_beds,raw_sqft,raw_perches,dist_fort_km,raw_price,scrape_note
+LPW-5972766,Nugegoda (Jambugasmulla),4 Beds,"2,169 sqft",13.74 Perches,9.5,Rs. 50M,Valid
+LPW-5955606,Nugegoda (Modern 6BR),6 Beds,"5,500 sqft",14.80 Perches,9.2,Rs. 143M ONO,Valid
+LPW-53752,Nugegoda (Kandawatta Rd),4 Beds,"4,500 sqft",19.00 Perches,9.0,Rs. 88M Negotiable,Valid
+LPW-54985,Nugegoda (Jambugasmulla Rd),5 Beds,"5,165 sqft",13.70 Perches,9.3,Rs. 155M Negotiable,Valid
+LPW-47545,Nugegoda (Stanley Thilakarathna),4 Beds,"2,000 sqft",11.00 Perches,9.8,Rs. 59M Negotiable,Valid
+LPW-NUG-01,Nugegoda (Mirihana),3 Beds,"2,150 sqft",10.00 Perches,10.2,Rs. 44M Negotiable,Valid
+LPW-NUG-02,Nugegoda (Udahamulla),4 Beds,"1,300 sqft",8.00 Perches,10.5,Rs. 40M,Valid
+LPW-NUG-03,Nugegoda (Hot Deal),4 Beds,"2,250 sqft",10.50 Perches,9.6,Rs. 57.5M ONO,Valid
+LPW-NUG-04,Nugegoda (Residential),4 Beds,"3,300 sqft",12.00 Perches,9.4,Rs. 85M,Valid
+LPW-NUG-05,Nugegoda (Luxury Lift),4 Beds,"4,160 sqft",14.00 Perches,9.1,Rs. 150M Negotiable,Valid
+LPW-DEH-01,Dehiwala (Fernando Gardens),4 Beds,"3,500 sqft",10.14 Perches,8.5,Rs. 150M,Valid
+LPW-DEH-02,Dehiwala (Carron Place),4 Beds,"3,200 sqft",7.80 Perches,8.2,Rs. 180M,Valid
+LPW-DEH-03,Dehiwala (Anderson Rd),4 Beds,"2,000 sqft",15.00 Perches,8.0,Rs. 180M,Valid
+LPW-KOT-01,Pita Kotte (Two Storey),4 Beds,"2,300 sqft",10.00 Perches,8.8,Rs. 68M,Valid
+LPW-C15-01,Colombo 15 (St Mary's Rd),2 Beds,"1,450 sqft",8.00 Perches,7.5,Rs. 51.2M Negotiable,Valid
+LPW-C15-02,Colombo 15 (Aluthmawatha),3 Beds,"1,754 sqft",15.00 Perches,4.2,Rs. 82.5M,Valid
+LPW-C06-01,Colombo 6 (46th Lane Wellawatte),5 Beds,"2,662 sqft",10.00 Perches,6.8,Rs. 115M Negotiable,Valid
+LPW-C06-02,Colombo 6 (Off Havelock Rd),4 Beds,"2,700 sqft",11.00 Perches,6.2,Rs. 123M,Valid
+LPW-C06-03,Colombo 6 (Pamankada Lane),5 Beds,"4,400 sqft",14.50 Perches,6.5,Rs. 180M Negotiable,Valid
+LPW-C06-04,Colombo 6 (Swarna Rd 4-Unit),8 Beds,"9,000 sqft",20.00 Perches,6.0,Rs. 350M,Valid
+LPW-C08-01,Colombo 8 (Borella Old House),4 Beds,"2,500 sqft",10.00 Perches,4.0,Rs. 100M Negotiable,Valid
+LPW-C08-02,Colombo 8 (Fairfield Gardens),4 Beds,"2,500 sqft",12.00 Perches,3.8,Rs. 130M Negotiable,Valid
+LPW-C08-03,Colombo 8 (Rodney Place),6 Beds,"5,000 sqft",23.00 Perches,4.1,Rs. 200M Negotiable,Valid
+LPW-C08-04,Colombo 8 (D.S. Senanayake Mw),3 Beds,"3,000 sqft",19.65 Perches,3.9,Rs. 255M Negotiable,Valid
+LPW-C08-05,Colombo 8 (Cotta Rd Borella),6 Beds,"3,535 sqft",18.00 Perches,4.2,Rs. 325M,Valid
+LPW-C05-01,Colombo 5 (Residential),3 Beds,"2,500 sqft",10.50 Perches,5.2,Rs. 140M Negotiable,Valid
+LPW-C05-02,Colombo 5 (Police Park Ave),3 Beds,"1,500 sqft",9.00 Perches,5.0,Rs. 150M,Valid
+LPW-C05-03,Colombo 5 (Edmonton Rd),6 Beds,"1,775 sqft",15.42 Perches,5.5,Rs. 208M Negotiable,Valid
+LPW-C05-04,Colombo 5 (Prime 9BR),7 Beds,"4,000 sqft",16.00 Perches,5.1,Rs. 300M Negotiable,Valid
+LPW-C03-01,Colombo 3 (Alfred House Gdns),5 Beds,"8,500 sqft",22.00 Perches,3.2,Rs. 285M,Valid
+LPW-C07-01,Colombo 7 (Col 7 Residential),4 Beds,"3,500 sqft",12.00 Perches,3.5,Rs. 230M Negotiable,Valid
+LPW-C07-02,Colombo 7 (PDH85),4 Beds,"4,200 sqft",9.70 Perches,3.4,Rs. 230M ONO,Valid
+LPW-C07-03,Colombo 7 (Rosmead Place),4 Beds,"3,580 sqft",15.00 Perches,3.3,Rs. 371.5M Negotiable,Valid
+LPW-C07-04,Colombo 7 (Bullers Lane),5 Beds,"5,441 sqft",17.84 Perches,3.6,Rs. 400M,Valid
+LPW-C07-05,Colombo 7 (Ward/Rosmead),5 Beds,"5,200 sqft",18.00 Perches,3.3,Rs. 450M Negotiable,Valid
+LPW-C07-06,Colombo 7 (Luxury 6000sqft),5 Beds,"6,000 sqft",20.00 Perches,3.2,Rs. 550M,Valid
+LPW-C07-07,Colombo 7 (Alexandra Place 1),5 Beds,"6,500 sqft",17.30 Perches,3.4,Rs. 650M Negotiable,Valid
+LPW-C07-08,Colombo 7 (Alexandra Place 2),5 Beds,"8,000 sqft",24.00 Perches,3.4,Rs. 700M ONO,Valid
+LPW-C05-MISS,Colombo 5 (Jawatta - Missing Sqft),5 Beds,,11.50 Perches,5.0,Rs. 160M Negotiable,Missing_Sqft
+LPW-PEP-BUILD,Pepiliyana (Build Cost Ad),5 Beds,"2,932 sqft",0.00 Perches,10.0,Rs. 34.65M [Build Cost Only],Build_Cost_Only
+LPW-C07-OUT,Colombo 7 (Rosemead 69p Mansion),8 Beds,"14,000 sqft",69.00 Perches,3.3,"Rs. 2,000M",Extreme_Outlier
